@@ -83,7 +83,7 @@ Para regenerar la lámina de ejemplo: `pip install python-pptx` y `python exampl
 - Los logotipos son marcas de PROMPERÚ; úsalos solo en material institucional autorizado.
 - Las cifras de `references/exportia.md` provienen del perfil del 13 de noviembre de 2026 y del Roadmap ExportIA versión 3; verifícalas antes de reutilizarlas. No hay presupuesto ni montos de financiamiento.
 - El skill no contiene secretos, credenciales, datos personales ni nombres de empresas.
-- Pendiente de decisión del autor: formato numérico único (ver `references/redaccion-y-datos.md`).
+- Formato numérico único: coma para miles y punto para decimales (ver `references/redaccion-y-datos.md`).
 
 ## Licencia
 

@@ -65,7 +65,7 @@ El skill original se construyó sobre la presentación web de Exporberto. Los ma
 | «Evita tablero de tarjetas» | Evitar | Las fichas con indicadores en tarjetas son el formato real de César | Permitido en fichas e indicadores; evitar solo el mosaico sin jerarquía. |
 | Espacio en blanco | «Prefiere aire» | Regla de César: aprovechar el espacio, sin blancos | Prevalece la regla de César. |
 | Versión antigua del Roadmap | — | La versión 2.1 (agosto de 2026) usa fondo rojo oscuro, DM Sans y Dela Gothic One; fue reemplazada por la versión 3 «con la línea gráfica de ExportIA» | No usar el estilo de la versión 2.1. |
-| Formato numérico | — | Fichas y tablero de continuidad: «2,021» y «44.6 %». Perfil CAF y Roadmap: «19 461» y «17,9 %» | Ver `references/redaccion-y-datos.md`. |
+| Formato numérico | — | Coma para miles y punto para decimales: «19,461», «2,021», «44.6 %», «17.9 %» | Ver `references/redaccion-y-datos.md`. |
 
 ## 5. Variantes de tablero (todas válidas; elige según el tipo)
 

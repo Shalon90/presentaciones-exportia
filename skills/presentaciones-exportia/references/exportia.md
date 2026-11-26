@@ -44,7 +44,7 @@ Reglas de redacción propias de estas soluciones:
 
 Indicador principal de la Fase 0: consolidar el 100 % de las fuentes de datos bajo un gobierno único antes de la Fase 1. Para 2027 se prevé implementar las Fases I y II.
 
-Evidencias de la Fase 0 (perfil del 13 de noviembre de 2026): inventario de Exporberto con 12 áreas, 54 referencias y un grafo de 2 331 nodos y 11 993 relaciones; catálogo de Ruth con 15 funciones y nueve dimensiones de análisis; tablero con un corte histórico de 28 946 RUC; Directorio de Estudios con 502 transcripciones y 3 166 recursos.
+Evidencias de la Fase 0 (perfil del 13 de noviembre de 2026): inventario de Exporberto con 12 áreas, 54 referencias y un grafo de 2,331 nodos y 11,993 relaciones; catálogo de Ruth con 15 funciones y nueve dimensiones de análisis; tablero con un corte histórico de 28,946 RUC; Directorio de Estudios con 502 transcripciones y 3,166 recursos.
 
 ## 4. Objetivos específicos y productos
 
@@ -58,20 +58,20 @@ Evidencias de la Fase 0 (perfil del 13 de noviembre de 2026): inventario de Expo
 
 | Meta | Valor | Medio de verificación |
 | --- | --- | --- |
-| Usuarios activos únicos de Exporberto en 2027 | 1 000 (activo = al menos una consulta válida en el año) | Registros de Exporberto (indicador de negocio: 1 000 pymes beneficiadas) |
+| Usuarios activos únicos de Exporberto en 2027 | 1,000 (activo = al menos una consulta válida en el año) | Registros de Exporberto (indicador de negocio: 1,000 pymes beneficiadas) |
 | Consultas de primer nivel que Exporberto resuelve directamente | 70 %–80 % | No definido en el perfil; proponer registro de consultas con evaluación de respuestas |
 | Reducción del tiempo promedio de reportes y respuestas con Ruth | 50 % | Medición de tiempos en el mes 12; usuarios con reducción en los tiempos de gestión |
 | Empresas participantes fuera de Lima y Callao | Al menos 60 %, con empresas de cinco o más departamentos | Registro de empresas por departamento |
 | Participantes en el lanzamiento y simulación | 500 (220 presenciales y 280 virtuales) | Registro de participantes presenciales (220) y virtuales (280) |
-| Continuidad exportadora | De 17,9 % (2021–2025) a 40 % al 2030 | Serie anual de continuidad de PROMPERÚ |
+| Continuidad exportadora | De 17.9 % (2021–2025) a 40 % al 2030 | Serie anual de continuidad de PROMPERÚ |
 
 Hitos de seguimiento: mes 4 (arquitectura y servicios en la nube habilitados), mes 9 (asistentes validados por separado) y mes 12 (puesta en servicio y lanzamiento nacional). Auditorías de seguridad en los meses 3 y 10.
 
 ## 6. Datos de contexto de la continuidad exportadora
 
-- 19 461 empresas peruanas exportaron entre 2021 y 2025.
-- 3 481 (17,9 %) exportaron de forma continua en los cinco años; 15 980 (82,1 %) son esporádicas, con exportaciones positivas en al menos un año.
-- Las micro, pequeñas y medianas empresas representan el 99,3 % de las empresas del Perú.
+- 19,461 empresas peruanas exportaron entre 2021 y 2025.
+- 3,481 (17.9 %) exportaron de forma continua en los cinco años; 15,980 (82.1 %) son esporádicas, con exportaciones positivas en al menos un año.
+- Las micro, pequeñas y medianas empresas representan el 99.3 % de las empresas del Perú.
 - Definición: la tasa de continuidad es la proporción de empresas que exportaron al menos una vez en el periodo y registraron exportaciones en cada uno de los cinco años.
 - Fuente: análisis de continuidad de PROMPERÚ, base reducida HS6 del Centro de Datos. Muestra siempre el corte y la versión que devuelve la herramienta.
 

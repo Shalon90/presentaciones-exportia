@@ -71,9 +71,9 @@ def main():
     texto(s, 0.58, 0.82, 12.67, 0.24, "Sector de ejemplo · Continuidad exportadora 2026 · Datos ilustrativos", size=13, color=GRIS)
 
     # Franja de indicadores
-    kpis = [("EMPRESAS", "1 000", "cohorte 2021–2025", MARINO, TINTA, MARINO),
-            ("SEGUIRÍAN", "620", "62,0 % del sector", MARINO, VERDE, MARINO),
-            ("EN RIESGO", "120", "12,0 % del sector", MARINO, ALERTA, MARINO),
+    kpis = [("EMPRESAS", "1,000", "cohorte 2021–2025", MARINO, TINTA, MARINO),
+            ("SEGUIRÍAN", "620", "62.0 % del sector", MARINO, VERDE, MARINO),
+            ("EN RIESGO", "120", "12.0 % del sector", MARINO, ALERTA, MARINO),
             ("NUEVAS 2026", "80", "sin historial previo", ROJO, MARINO, MARINO),
             ("CARTERA PROPUESTA", "200", "para contacto prioritario", ROJO, ROJO, MARINO)]
     for i, (et, cifra, desc, borde, ccol, _) in enumerate(kpis):

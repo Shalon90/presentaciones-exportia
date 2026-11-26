@@ -23,7 +23,8 @@ Produce material sobrio, denso y verificable: conclusión primero, rojo instituc
 ## Reglas esenciales
 
 ### Idioma, tono y contenido
-- Escribe en español, con tono ejecutivo y la conclusión primero. El título de cada lámina o sección enuncia el hallazgo («Agronegocios: 2 021 empresas exportarían en 2026 y 495 están en riesgo»), no el tema («Resultados»).
+- Escribe en español, con tono ejecutivo y la conclusión primero. El título de cada lámina o sección enuncia el hallazgo («Agronegocios: 2,021 empresas exportarían en 2026 y 495 están en riesgo»), no el tema («Resultados»).
+- Números: coma para miles y punto para decimales (19,461; 17.9 %), en todo el material.
 - Escribe nombres completos. Desarrolla toda sigla la primera vez que aparezca (por ejemplo, «Comisión de Promoción del Perú para la Exportación y el Turismo»). Los nombres propios de productos (ExportIA, Exporberto, Ruth, RUTEX) se mantienen.
 - Prefiere gráficos y cuadros siempre que ayuden a probar el punto; reserva el texto corrido para la conclusión y el contexto.
 - Aprovecha el espacio: sin bloques vacíos ni láminas con un solo párrafo. Cada zona lleva contenido útil.

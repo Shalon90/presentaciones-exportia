@@ -27,8 +27,8 @@ Reglas de diseño:
 
 - Cabecera de 79 px en azul marino `#17384B` con borde superior rojo de 5 px (variante de continuidad), o granate `#7F0A18` con borde inferior `#DA291C` (variante Test del Exportador). Logotipo reverso de 240–350 px de ancho; separador vertical fino entre logotipo y título.
 - Lienzo `#F3F6F7`; tarjetas blancas con borde `#D8E1E6` y radio 12–16 px (7 px en controles).
-- Rejilla máxima de 1 660–1 920 px, centrada; relleno lateral `clamp(20px, 2.5vw, 42px)`.
-- Puntos de corte observados: 1 260, 930 y 650 px. En ≤930 px los filtros pasan a un botón «Filtros» y las columnas de tabla secundarias se ocultan; en ≤650 px los indicadores van de 1 o 2 por fila.
+- Rejilla máxima de 1,660–1,920 px, centrada; relleno lateral `clamp(20px, 2.5vw, 42px)`.
+- Puntos de corte observados: 1,260, 930 y 650 px. En ≤930 px los filtros pasan a un botón «Filtros» y las columnas de tabla secundarias se ocultan; en ≤650 px los indicadores van de 1 o 2 por fila.
 
 ## 3. Tarjetas de indicador
 
@@ -45,7 +45,7 @@ Cada tarjeta contiene: etiqueta en mayúsculas (12 px, negrita, `#526774`), cifr
 .kpi .note{font-size:12px;color:var(--pp-text-2)}
 ```
 
-Dos subtítulos útiles: en el descriptor, la composición («19 461 cohorte 2021–2025 + 1 749 nuevas 2026»); en la tarjeta de estado, la regla («Suma de probabilidades · 19 461 RUC»).
+Dos subtítulos útiles: en el descriptor, la composición («19,461 cohorte 2021–2025 + 1,749 nuevas 2026»); en la tarjeta de estado, la regla («Suma de probabilidades · 19,461 RUC»).
 
 ## 4. Gráficos
 
@@ -62,13 +62,13 @@ Dos subtítulos útiles: en el descriptor, la composición («19 461 cohorte 202
 - Filas de 40–52 px, sin cuadrícula vertical, separador horizontal fino; nombre en negrita y debajo el identificador en gris.
 - Etiquetas de estado como «píldoras» de radio 4 px, 12 px, negrita, con fondo tenue y texto oscuro del mismo matiz (alta: verde `#E1F1E8` con `#126447`; media: ámbar `#FFF0D0` con `#805500`; baja: rosa `#FADDE3` con `#8E2236`; neutro: azul grisáceo `#E7EEF2` con `#234A62`). Siempre con palabra, no solo color.
 - Cifras alineadas a la derecha o con barra bajo el número; porcentajes con un decimal y espacio antes del símbolo según el estándar de `references/redaccion-y-datos.md`.
-- Paginación inferior («1–50 de 21 210 · página 1 de 425») con botones Anterior y Siguiente; exportación a CSV desde la barra de herramientas respetando los filtros activos.
+- Paginación inferior («1–50 de 21,210 · página 1 de 425») con botones Anterior y Siguiente; exportación a CSV desde la barra de herramientas respetando los filtros activos.
 
 ## 6. Filtros
 
 - Agrupados con títulos en mayúsculas rojos pequeños («PRONÓSTICO Y TRAYECTORIA», «UBICACIÓN Y ACTIVIDAD»).
 - Búsqueda por nombre o identificador con atajo de teclado («/») anunciado en una ayuda.
-- Selectores nativos con icono de flecha; grupos excluyentes como lista de opciones con conteo («Todas las empresas · 21 210»); interruptores segmentados para dos estados («Total | Activa»).
+- Selectores nativos con icono de flecha; grupos excluyentes como lista de opciones con conteo («Todas las empresas · 21,210»); interruptores segmentados para dos estados («Total | Activa»).
 - Chips de filtros activos sobre la tabla, cada uno con botón para quitarlo, y un botón «Limpiar todo».
 - Un aviso informativo (fondo `#EDF5F8`, texto `#285168`, ícono de información) explica los límites de la base o el significado del pronóstico.
 
@@ -88,14 +88,14 @@ Al activar una fila se abre un panel a la derecha (hasta 540 px) con `role="dial
 
 ## 9. Rendimiento y datos
 
-- Datos incrustados y paginados; filtra y ordena en memoria. Hasta unos 25 000 filas funciona sin servidor; más allá, usa agregados.
+- Datos incrustados y paginados; filtra y ordena en memoria. Hasta unos 25,000 filas funciona sin servidor; más allá, usa agregados.
 - No incluyas datos personales de personas naturales, documentos de identidad ni credenciales. Para empresas, usa el Registro Único de Contribuyentes (RUC) y la razón social solo si el tablero es de uso interno y el usuario lo autoriza.
 - Muestra siempre la versión de los datos (corte, versión de la base HS6) en la cabecera o en el pie.
 
 ## 10. Verificación
 
 1. Abre el archivo sin conexión y comprueba que no hay solicitudes externas.
-2. Captura pantalla en 1 440 × 900 px y en 390 px de ancho; revisa que nada se corte ni se solape.
+2. Captura pantalla en 1,440 × 900 px y en 390 px de ancho; revisa que nada se corte ni se solape.
 3. Ejecuta `python scripts/validar_identidad.py tablero.html` para detectar colores fuera de la paleta y tipografías no previstas.
 4. Prueba el teclado: tabulación en orden lógico, apertura y cierre del panel, orden de columnas.
 5. Compara las cifras de las tarjetas con la tabla filtrada.

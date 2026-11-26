@@ -6,7 +6,7 @@ Reglas de trabajo de César Santos para todo material de PROMPERÚ y ExportIA.
 
 - **Español**, registro formal y directo. Sin anglicismos innecesarios.
 - **Conclusión primero.** La primera frase de un párrafo, informe o lámina es la conclusión; el sustento va después.
-- **Títulos que afirman:** «Los productos pesqueros tienen la mayor continuidad (48,5 %) y la menor brecha», no «Productos pesqueros».
+- **Títulos que afirman:** «Los productos pesqueros tienen la mayor continuidad (48.5 %) y la menor brecha», no «Productos pesqueros».
 - **Nombres completos y sin siglas sin desarrollar.** Primera aparición: nombre completo y, si hace falta, la sigla entre paréntesis. Nombres propios de productos (ExportIA, Exporberto, Ruth, RUTEX) y la marca PROMPERÚ se conservan tal cual. Algunas siglas de uso habitual en los datos (RUC, FOB, HS6) se definen en una nota al pie o glosario del documento: Registro Único de Contribuyentes; valor libre a bordo (FOB, por sus siglas en inglés); Sistema Armonizado a seis dígitos (HS6, por sus siglas en inglés).
 - **Frases cortas y verbos concretos.** Tres a cinco mensajes por composición.
 - **Gráficos y cuadros siempre que ayuden** a probar un punto; el texto interpreta, no repite.
@@ -25,8 +25,8 @@ Toda cifra lleva:
 
 Formato:
 
-- Un solo estilo numérico por documento. En contenido nuevo de ExportIA y del perfil de cooperación técnica usa el estándar del perfil: separador de miles con espacio (19 461), coma decimal (17,9 %), espacio antes de «%». Al editar fichas o tableros que ya usan coma de miles y punto decimal (2,021; 44.6 %), conserva ese estilo dentro del archivo. **Pendiente de decisión de César:** unificar todo al estándar del perfil. Hasta entonces no mezcles estilos dentro de un mismo documento.
-- Moneda: «US$ 7 090 millones» o «US$ 100 mil»; no abrevies a «M» ni a «k».
+- Formato numérico único (decisión de César, 26-11-2026): coma para separar miles y punto para decimales, en todo documento, lámina o tablero. Ejemplos: 19,461 empresas; 17.9 %; US$ 1,250.5 millones. Espacio antes de «%». No uses espacio ni punto como separador de miles, ni coma decimal. Al editar material anterior con otro estilo, conviértelo a este estándar.
+- Moneda: «US$ 7,090 millones» o «US$ 100 mil»; no abrevies a «M» ni a «k».
 - Porcentajes con un decimal salvo que el dato de origen traiga otra precisión.
 - Rangos con raya: «2021–2025».
 - Verifica que las sumas cuadren entre título, tarjetas, tablas y notas (por ejemplo, cohorte + nuevas = total). Si hay diferencias legítimas por método o universo, explícalas en una nota de conciliación.
