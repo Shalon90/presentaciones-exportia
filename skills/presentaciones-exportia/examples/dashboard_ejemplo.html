@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tablero de ejemplo · Continuidad exportadora</title>
+<meta name="description" content="Ejemplo ilustrativo de tablero con la identidad visual PROMPERÚ · Ruta Exportadora. Datos ficticios.">
+<style>
+:root{
+  --pp-red:#C8102E;--pp-red-dark:#A50B26;--pp-red-tint:#FBE6EA;
+  --pp-ink:#172D3B;--pp-text-2:#526774;--pp-line:#D8E1E6;--pp-canvas:#F3F6F7;--pp-white:#fff;
+  --pp-navy:#17384B;--pp-blue:#1777B4;--pp-focus:#0A73AD;
+  --pp-ok:#18815B;--pp-warn:#C88708;--pp-warn-text:#805500;--pp-risk:#BA1738;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--pp-canvas);color:var(--pp-ink);font:14px/1.45 Arial,Helvetica,sans-serif;font-feature-settings:"tnum"}
+button,input,select{font:inherit}
+:focus-visible{outline:3px solid var(--pp-focus);outline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);border:0}
+.brandbar{min-height:72px;background:var(--pp-navy);border-top:5px solid var(--pp-red);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 clamp(18px,2.5vw,42px);color:#fff}
+.brandbar img{width:260px;height:auto;display:block}
+.brand-title{font-weight:800;font-size:15px;line-height:1.15}
+.brand-title small{display:block;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:#C6D9E1;margin-top:3px}
+.layout{display:grid;grid-template-columns:272px minmax(0,1fr);max-width:1440px;margin:auto;background:var(--pp-white);min-height:calc(100vh - 77px)}
+.filters{background:#F5F7F7;border-right:1px solid var(--pp-line);padding:22px 18px}
+.filters h2{margin:0 0 14px;font-size:17px}
+.filters h3{margin:18px 0 10px;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--pp-red-dark)}
+.field label{display:block;font-size:12px;font-weight:700;margin:0 0 6px;color:#334B58}
+.field input,.field select{width:100%;min-height:40px;border:1px solid #B9C9D1;border-radius:7px;background:#fff;padding:8px 10px;color:var(--pp-ink)}
+.link-btn{border:0;background:none;color:var(--pp-red-dark);font-weight:700;text-decoration:underline;cursor:pointer;padding:4px 0;margin-top:14px}
+main{padding:24px clamp(18px,2.5vw,42px) 32px;min-width:0}
+h1{margin:0;color:var(--pp-navy);font-size:28px;line-height:1.12;letter-spacing:-.02em}
+.lede{margin:8px 0 0;color:var(--pp-text-2);max-width:74ch}
+.edition{display:inline-block;margin-top:12px;font-size:12px;color:var(--pp-text-2);border:1px solid var(--pp-line);border-radius:5px;padding:5px 9px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:20px 0 14px}
+.kpi{background:#fff;border:1px solid var(--pp-line);border-top:3px solid var(--pp-navy);border-radius:12px;padding:14px 16px}
+.kpi.accent{border-top-color:var(--pp-red)}
+.kpi .label{font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--pp-text-2)}
+.kpi .value{font-size:28px;font-weight:800;letter-spacing:-.025em;color:var(--pp-navy)}
+.kpi.ok .value{color:var(--pp-ok)}.kpi.risk .value{color:var(--pp-risk)}.kpi.warn .value{color:var(--pp-warn-text)}.kpi.accent .value{color:var(--pp-red)}
+.kpi .note{font-size:12px;color:var(--pp-text-2)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:14px;margin-bottom:14px}
+.card{background:#fff;border:1px solid var(--pp-line);border-radius:12px;padding:16px}
+.card h2{margin:0 0 4px;font-size:15px;color:var(--pp-navy)}
+.card .sub{margin:0 0 12px;font-size:12px;color:var(--pp-text-2)}
+.dist{display:flex;height:14px;border-radius:3px;overflow:hidden;background:#E2E9EC}
+.dist i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px;font-size:12px;color:var(--pp-text-2)}
+.mini{min-width:0;margin-top:12px;font-size:13px}.mini td{padding:7px 0;border-bottom:1px solid #E5ECEF}.mini td:last-child{text-align:right;font-weight:700}
+.legend b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px;min-height:28px}
+.chip{border:1px solid #C4D3DA;background:#EDF4F6;color:#24485C;border-radius:30px;padding:4px 10px;font-size:12px;font-weight:700;cursor:pointer}
+.bar-row{display:grid;grid-template-columns:96px 1fr 44px;align-items:center;gap:8px;margin:7px 0;font-size:13px}
+.bar-row .track{height:16px;background:#E2E9EC;border-radius:3px;overflow:hidden}
+.bar-row .fill{height:100%;background:var(--pp-navy)}
+.bar-row.top .fill{background:var(--pp-red)}
+.bar-row .val{text-align:right;font-weight:700}
+.toolbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:8px;font-size:12px;color:var(--pp-text-2)}
+.toolbar b{font-size:14px;color:var(--pp-ink)}
+.tablewrap{overflow:auto;border:1px solid var(--pp-line);border-radius:12px}
+table{width:100%;border-collapse:separate;border-spacing:0;min-width:560px}
+thead th{position:sticky;top:0;background:#EAF0F2;border-bottom:1px solid #CBD8DE;padding:10px 12px;text-align:left;font-size:12px;letter-spacing:.045em;text-transform:uppercase;color:#3C5B6C}
+thead th button{all:unset;cursor:pointer;font-weight:900;text-transform:uppercase;letter-spacing:.045em}
+tbody td{padding:10px 12px;border-bottom:1px solid #E5ECEF}
+td.num,th.num{text-align:right}
+.pill{display:inline-block;font-size:12px;font-weight:800;padding:4px 8px;border-radius:4px}
+.pill.alta{background:#E1F1E8;color:#126447}.pill.media{background:#FFF0D0;color:var(--pp-warn-text)}.pill.baja{background:#FADDE3;color:#8E2236}
+.small{display:block;font-size:12px;color:var(--pp-text-2)}
+.pager{display:flex;justify-content:space-between;align-items:center;padding:10px 2px;font-size:12px;color:var(--pp-text-2)}
+.pager button{border:1px solid #B5C7D0;background:#fff;border-radius:7px;padding:7px 12px;font-weight:700;color:var(--pp-navy);cursor:pointer}
+.pager button:disabled{opacity:.45;cursor:not-allowed}
+.foot{margin-top:14px;font-size:12px;color:var(--pp-text-2)}
+@media(max-width:930px){.layout{grid-template-columns:1fr}.filters{border-right:0;border-bottom:1px solid var(--pp-line)}.grid2{grid-template-columns:1fr}.brandbar img{width:200px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="brandbar">
+  <img src="../assets/promperu-ruta-exportadora-reverse.png" alt="PROMPERÚ · Ruta Exportadora">
+  <div class="brand-title">Continuidad exportadora<small>Cartera de empresas · ejemplo</small></div>
+</header>
+<div class="layout">
+  <aside class="filters" aria-label="Filtros de empresas">
+    <h2>Explorar empresas</h2>
+    <div class="field"><label for="q">Nombre de la empresa</label><input id="q" type="search" placeholder="Escriba un nombre" autocomplete="off"></div>
+    <h3>Pronóstico</h3>
+    <div class="field"><label for="nivel">Probabilidad de exportar en 2026</label>
+      <select id="nivel"><option value="">Todos los niveles</option><option value="Alta">Alta (≥ 70 %)</option><option value="Media">Media (30–70 %)</option><option value="Baja">Baja (&lt; 30 %)</option></select></div>
+    <h3>Ubicación</h3>
+    <div class="field"><label for="region">Región</label><select id="region"><option value="">Todas las regiones</option></select></div>
+    <button class="link-btn" id="limpiar" type="button">Limpiar todo</button>
+  </aside>
+  <main>
+    <section aria-labelledby="titulo">
+      <h1 id="titulo">21 % de las empresas de la vista tiene probabilidad alta de exportar en 2026</h1>
+      <p class="lede">Ejemplo ilustrativo con datos ficticios: use los filtros de la izquierda para acotar la lista. Todos los indicadores y el gráfico responden al mismo filtro.</p>
+      <span class="edition">Datos ilustrativos · corte ficticio 31.08.2026 · no es una fuente oficial</span>
+    </section>
+    <section class="kpis" aria-label="Indicadores de la vista">
+      <div class="kpi"><div class="label">Empresas en la vista</div><div class="value" id="k-total">0</div><div class="note" id="k-nota">de 0 en la cartera</div></div>
+      <div class="kpi ok"><div class="label">Probabilidad alta</div><div class="value" id="k-alta">0</div><div class="note">≥ 70 % · empresas</div></div>
+      <div class="kpi warn"><div class="label">Probabilidad media</div><div class="value" id="k-media">0</div><div class="note">30–70 % · empresas</div></div>
+      <div class="kpi risk"><div class="label">Probabilidad baja</div><div class="value" id="k-baja">0</div><div class="note">&lt; 30 % · en riesgo</div></div>
+    </section>
+    <section class="grid2">
+      <div class="card"><h2>Distribución de probabilidad en 2026</h2><p class="sub">Participación sobre las empresas de la vista</p>
+        <div class="dist" id="dist" role="img" aria-label="Distribución"></div>
+        <div class="legend"><span><b style="background:var(--pp-ok)"></b>Alta</span><span><b style="background:var(--pp-warn)"></b>Media</span><span><b style="background:var(--pp-risk)"></b>Baja</span></div>
+        <table class="mini" aria-label="Detalle de la distribución"><tbody id="mini"></tbody></table>
+      </div>
+      <div class="card"><h2>Empresas por región</h2><p class="sub">Número de empresas en la vista</p><div id="regiones"></div></div>
+    </section>
+    <div class="chips" id="chips" aria-label="Filtros activos"></div>
+    <div class="toolbar"><span><b id="cuenta">0</b> empresas</span><span>Ordene pulsando el encabezado de una columna</span></div>
+    <div class="tablewrap">
+      <table aria-label="Empresas y probabilidad de exportar en 2026 (datos ilustrativos)">
+        <thead><tr>
+          <th scope="col" aria-sort="none"><button data-k="nombre" type="button">Empresa</button></th>
+          <th scope="col" aria-sort="none"><button data-k="region" type="button">Región</button></th>
+          <th scope="col">Nivel</th>
+          <th scope="col" class="num" aria-sort="descending"><button data-k="prob" type="button">Prob. 2026 ↓</button></th>
+        </tr></thead>
+        <tbody id="filas"></tbody>
+      </table>
+    </div>
+    <div class="pager"><span id="pagina"></span><span><button id="ant" type="button">Anterior</button> <button id="sig" type="button">Siguiente</button></span></div>
+    <p class="foot">Fuente: datos ficticios generados en este archivo para ilustrar el patrón. En un tablero real: fuente, corte, versión de la base y criterio de cada nivel.</p>
+  </main>
+</div>
+<script>
+(function(){
+  var regiones=["Lima","Piura","Arequipa","La Libertad","Cusco","Junín","Tacna"];
+  var datos=[],sem=7;
+  function rnd(){sem=(sem*9301+49297)%233280;return sem/233280}
+  for(var i=1;i<=240;i++){var p=Math.round(rnd()*1000)/10;datos.push({nombre:"Empresa de ejemplo "+String(i).padStart(3,"0"),region:regiones[Math.floor(Math.pow(rnd(),1.7)*regiones.length)],prob:p,nivel:p>=70?"Alta":p>=30?"Media":"Baja"})}
+  var st={q:"",nivel:"",region:"",orden:"prob",dir:-1,pag:0},TAM=10;
+  var $=function(id){return document.getElementById(id)};
+  var fmt=new Intl.NumberFormat("es-PE");
+  regiones.forEach(function(r){var o=document.createElement("option");o.value=r;o.textContent=r;$("region").appendChild(o)});
+  function vista(){return datos.filter(function(d){return(!st.q||d.nombre.toLowerCase().indexOf(st.q)>-1)&&(!st.nivel||d.nivel===st.nivel)&&(!st.region||d.region===st.region)})}
+  function pintar(){
+    var v=vista(),n=v.length,c={Alta:0,Media:0,Baja:0},r={};
+    v.forEach(function(d){c[d.nivel]++;r[d.region]=(r[d.region]||0)+1});
+    $("k-total").textContent=fmt.format(n);$("k-nota").textContent="de "+fmt.format(datos.length)+" en la cartera";
+    $("k-alta").textContent=fmt.format(c.Alta);$("k-media").textContent=fmt.format(c.Media);$("k-baja").textContent=fmt.format(c.Baja);
+    var pct=n?Math.round(c.Alta/n*100):0;
+    $("titulo").textContent=pct+" % de las empresas de la vista tiene probabilidad alta de exportar en 2026";
+    $("dist").innerHTML=n?'<i style="width:'+c.Alta/n*100+'%;background:var(--pp-ok)"></i><i style="width:'+c.Media/n*100+'%;background:var(--pp-warn)"></i><i style="width:'+c.Baja/n*100+'%;background:var(--pp-risk)"></i>':"";
+    $("mini").innerHTML=[["Alta (≥ 70 %)","Alta"],["Media (30–70 %)","Media"],["Baja (< 30 %)","Baja"]].map(function(x){return"<tr><td>"+x[0]+"</td><td>"+fmt.format(c[x[1]])+" · "+(n?(c[x[1]]/n*100).toFixed(1).replace(".",","):"0,0")+" %</td></tr>"}).join("");
+    $("dist").setAttribute("aria-label","Alta "+c.Alta+", media "+c.Media+", baja "+c.Baja+" empresas");
+    var lista=Object.keys(r).sort(function(a,b){return r[b]-r[a]}),max=lista.length?r[lista[0]]:1;
+    $("regiones").innerHTML=lista.map(function(k,i){return'<div class="bar-row'+(i===0?" top":"")+'"><span>'+k+'</span><span class="track"><span class="fill" style="display:block;width:'+r[k]/max*100+'%"></span></span><span class="val">'+r[k]+'</span></div>'}).join("")||"<p class=sub>Sin empresas con este filtro.</p>";
+    var chips=[];if(st.q)chips.push(["q",'Nombre: "'+st.q+'"']);if(st.nivel)chips.push(["nivel","Nivel: "+st.nivel]);if(st.region)chips.push(["region","Región: "+st.region]);
+    $("chips").innerHTML=chips.map(function(x){return'<button class="chip" data-k="'+x[0]+'" type="button" aria-label="Quitar filtro '+x[1]+'">'+x[1]+" ×</button>"}).join("");
+    v.sort(function(a,b){var x=a[st.orden],y=b[st.orden];return(x>y?1:x<y?-1:0)*st.dir});
+    var ini=st.pag*TAM,pagv=v.slice(ini,ini+TAM);
+    $("filas").innerHTML=pagv.map(function(d){return"<tr><td>"+d.nombre+"</td><td>"+d.region+'</td><td><span class="pill '+d.nivel.toLowerCase()+'">'+d.nivel+'</span></td><td class="num"><b>'+d.prob.toFixed(1).replace(".",",")+" %</b></td></tr>"}).join("")||'<tr><td colspan="4">Sin empresas con esta combinación. Cambie algún filtro o pulse «Limpiar todo».</td></tr>';
+    $("cuenta").textContent=fmt.format(n);
+    $("pagina").textContent=n?(ini+1)+"–"+Math.min(ini+TAM,n)+" de "+fmt.format(n)+" · página "+(st.pag+1)+" de "+Math.ceil(n/TAM):"0 resultados";
+    $("ant").disabled=st.pag===0;$("sig").disabled=ini+TAM>=n;
+    document.querySelectorAll("thead th[aria-sort]").forEach(function(th){var k=th.querySelector("button").dataset.k;th.setAttribute("aria-sort",k===st.orden?(st.dir>0?"ascending":"descending"):"none")});
+  }
+  $("q").addEventListener("input",function(e){st.q=e.target.value.trim().toLowerCase();st.pag=0;pintar()});
+  $("nivel").addEventListener("change",function(e){st.nivel=e.target.value;st.pag=0;pintar()});
+  $("region").addEventListener("change",function(e){st.region=e.target.value;st.pag=0;pintar()});
+  $("limpiar").addEventListener("click",function(){st.q=st.nivel=st.region="";$("q").value=$("nivel").value=$("region").value="";st.pag=0;pintar()});
+  $("chips").addEventListener("click",function(e){var k=e.target.closest("button");if(!k)return;st[k.dataset.k]="";$(k.dataset.k==="q"?"q":k.dataset.k).value="";st.pag=0;pintar()});
+  document.querySelector("thead").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var k=b.dataset.k;st.dir=st.orden===k?-st.dir:(k==="prob"?-1:1);st.orden=k;st.pag=0;pintar()});
+  $("ant").addEventListener("click",function(){st.pag--;pintar()});$("sig").addEventListener("click",function(){st.pag++;pintar()});
+  document.addEventListener("keydown",function(e){if(e.key==="/"&&document.activeElement.tagName!=="INPUT"){e.preventDefault();$("q").focus()}});
+  pintar();
+})();
+</script>
+</body>
+</html>

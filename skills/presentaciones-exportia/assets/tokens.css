@@ -1,0 +1,34 @@
+/* Identidad visual PROMPERÚ · Ruta Exportadora · ExportIA — tokens para web.
+   Valores medidos en materiales reales (ver references/sistema-visual.md). */
+:root{
+  /* Marca */
+  --pp-red:#C8102E;          /* rojo de trabajo: títulos, cifras clave, series destacadas, botones */
+  --pp-red-dark:#A50B26;     /* hover, texto rojo sobre fondo tenue, borde activo */
+  --pp-red-deep:#7F0A18;     /* cabecera granate (Test del Exportador); texto blanco encima */
+  --pp-red-tint:#FBE6EA;     /* fondo tenue de énfasis */
+  --pp-logo-red:#C4122F;     /* rojo exacto del logotipo; no usar para texto nuevo */
+
+  /* Neutros */
+  --pp-ink:#222831;          /* texto principal y bandas oscuras */
+  --pp-text-2:#5F6268;       /* texto secundario */
+  --pp-gray-500:#87898E;     /* decorativo; no usar como texto sobre blanco */
+  --pp-line:#D9DCE1;         /* bordes y divisores */
+  --pp-gray-100:#F4F5F7;     /* tarjetas y superficies de apoyo */
+  --pp-canvas:#F3F6F7;       /* fondo de página de tableros */
+  --pp-white:#FFFFFF;
+
+  /* Estructura y datos */
+  --pp-navy:#0D3550;         /* cabeceras de bloque, segunda serie, mapas */
+  --pp-blue:#1777B4;         /* serie comparativa clara en gráficos web */
+  --pp-focus:#0A73AD;        /* anillo de foco accesible */
+
+  /* Estados (web, probados en Dashboard de continuidad) */
+  --pp-ok:#18815B;           /* alta probabilidad, exportó, cumple */
+  --pp-warn:#C88708;         /* media; para texto usar --pp-warn-text */
+  --pp-warn-text:#805500;    /* ámbar con contraste AA sobre blanco o tenue */
+  --pp-risk:#BA1738;         /* en riesgo, baja probabilidad */
+
+  --pp-radius:12px; --pp-radius-sm:7px;
+  --pp-font:Arial,Helvetica,sans-serif;
+  --pp-font-display:Montserrat,Arial,Helvetica,sans-serif;
+}
